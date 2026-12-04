@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T07:46:04Z",
+  "updated_at": "2026-12-04T11:01:00Z",
   "rounds": [
     {
       "event": 1,
@@ -785,64 +785,64 @@
       "event": 13,
       "teams": {
         "0": {
-          "round_points": 171,
+          "round_points": 189,
           "league_points": 4,
           "cumulative_league_points": 75,
-          "cumulative_raw_points": 3070
+          "cumulative_raw_points": 3088
         },
         "1": {
-          "round_points": 205,
+          "round_points": 218,
           "league_points": 8,
           "cumulative_league_points": 97,
-          "cumulative_raw_points": 3176
+          "cumulative_raw_points": 3189
         },
         "2": {
-          "round_points": 169,
+          "round_points": 175,
           "league_points": 2,
           "cumulative_league_points": 95,
-          "cumulative_raw_points": 3239
+          "cumulative_raw_points": 3245
         },
         "3": {
-          "round_points": 179,
+          "round_points": 206,
           "league_points": 5,
           "cumulative_league_points": 54,
-          "cumulative_raw_points": 2913
+          "cumulative_raw_points": 2940
         },
         "4": {
-          "round_points": 212,
-          "league_points": 10,
-          "cumulative_league_points": 68,
-          "cumulative_raw_points": 3016
+          "round_points": 219,
+          "league_points": 9,
+          "cumulative_league_points": 67,
+          "cumulative_raw_points": 3023
         },
         "5": {
-          "round_points": 201,
+          "round_points": 212,
           "league_points": 7,
           "cumulative_league_points": 64,
-          "cumulative_raw_points": 2972
+          "cumulative_raw_points": 2983
         },
         "6": {
-          "round_points": 153,
+          "round_points": 162,
           "league_points": 0,
           "cumulative_league_points": 57,
-          "cumulative_raw_points": 2960
+          "cumulative_raw_points": 2969
         },
         "7": {
-          "round_points": 170,
+          "round_points": 178,
           "league_points": 3,
           "cumulative_league_points": 64,
-          "cumulative_raw_points": 2967
+          "cumulative_raw_points": 2975
         },
         "8": {
-          "round_points": 210,
-          "league_points": 9,
-          "cumulative_league_points": 78,
-          "cumulative_raw_points": 3089
+          "round_points": 224,
+          "league_points": 10,
+          "cumulative_league_points": 79,
+          "cumulative_raw_points": 3103
         },
         "9": {
-          "round_points": 198,
+          "round_points": 211,
           "league_points": 6,
           "cumulative_league_points": 63,
-          "cumulative_raw_points": 2970
+          "cumulative_raw_points": 2983
         }
       }
     }
@@ -851,52 +851,52 @@
     {
       "team_id": "1",
       "league_points": 97,
-      "raw_points": 3176
+      "raw_points": 3189
     },
     {
       "team_id": "2",
       "league_points": 95,
-      "raw_points": 3239
+      "raw_points": 3245
     },
     {
       "team_id": "8",
-      "league_points": 78,
-      "raw_points": 3089
+      "league_points": 79,
+      "raw_points": 3103
     },
     {
       "team_id": "0",
       "league_points": 75,
-      "raw_points": 3070
+      "raw_points": 3088
     },
     {
       "team_id": "4",
-      "league_points": 68,
-      "raw_points": 3016
+      "league_points": 67,
+      "raw_points": 3023
     },
     {
       "team_id": "5",
       "league_points": 64,
-      "raw_points": 2972
+      "raw_points": 2983
     },
     {
       "team_id": "7",
       "league_points": 64,
-      "raw_points": 2967
+      "raw_points": 2975
     },
     {
       "team_id": "9",
       "league_points": 63,
-      "raw_points": 2970
+      "raw_points": 2983
     },
     {
       "team_id": "6",
       "league_points": 57,
-      "raw_points": 2960
+      "raw_points": 2969
     },
     {
       "team_id": "3",
       "league_points": 54,
-      "raw_points": 2913
+      "raw_points": 2940
     }
   ]
 }
