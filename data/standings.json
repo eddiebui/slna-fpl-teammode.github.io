@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T19:24:15Z",
+  "updated_at": "2026-12-31T00:59:17Z",
   "rounds": [
     {
       "event": 1,
@@ -1110,118 +1110,118 @@
       "event": 18,
       "teams": {
         "0": {
-          "round_points": 55,
-          "league_points": 3,
-          "cumulative_league_points": 100,
-          "cumulative_raw_points": 4216
+          "round_points": 284,
+          "league_points": 6,
+          "cumulative_league_points": 103,
+          "cumulative_raw_points": 4445
         },
         "1": {
-          "round_points": 78,
+          "round_points": 351,
           "league_points": 10,
           "cumulative_league_points": 130,
-          "cumulative_raw_points": 4342
+          "cumulative_raw_points": 4615
         },
         "2": {
-          "round_points": 77,
-          "league_points": 9,
-          "cumulative_league_points": 131,
-          "cumulative_raw_points": 4470
+          "round_points": 277,
+          "league_points": 3,
+          "cumulative_league_points": 125,
+          "cumulative_raw_points": 4670
         },
         "3": {
-          "round_points": 55,
-          "league_points": 3,
-          "cumulative_league_points": 73,
-          "cumulative_raw_points": 4026
+          "round_points": 221,
+          "league_points": 0,
+          "cumulative_league_points": 70,
+          "cumulative_raw_points": 4192
         },
         "4": {
-          "round_points": 56,
-          "league_points": 4,
-          "cumulative_league_points": 80,
-          "cumulative_raw_points": 4073
+          "round_points": 281,
+          "league_points": 5,
+          "cumulative_league_points": 81,
+          "cumulative_raw_points": 4298
         },
         "5": {
-          "round_points": 58,
-          "league_points": 6,
-          "cumulative_league_points": 97,
-          "cumulative_raw_points": 4150
+          "round_points": 292,
+          "league_points": 7,
+          "cumulative_league_points": 98,
+          "cumulative_raw_points": 4384
         },
         "6": {
-          "round_points": 62,
+          "round_points": 298,
           "league_points": 8,
           "cumulative_league_points": 90,
-          "cumulative_raw_points": 4120
+          "cumulative_raw_points": 4356
         },
         "7": {
-          "round_points": 55,
-          "league_points": 3,
-          "cumulative_league_points": 92,
-          "cumulative_raw_points": 4164
+          "round_points": 307,
+          "league_points": 9,
+          "cumulative_league_points": 98,
+          "cumulative_raw_points": 4416
         },
         "8": {
-          "round_points": 57,
-          "league_points": 5,
-          "cumulative_league_points": 104,
-          "cumulative_raw_points": 4218
+          "round_points": 265,
+          "league_points": 2,
+          "cumulative_league_points": 101,
+          "cumulative_raw_points": 4426
         },
         "9": {
-          "round_points": 61,
-          "league_points": 7,
-          "cumulative_league_points": 93,
-          "cumulative_raw_points": 4129
+          "round_points": 279,
+          "league_points": 4,
+          "cumulative_league_points": 90,
+          "cumulative_raw_points": 4347
         }
       }
     }
   ],
   "standings": [
     {
-      "team_id": "2",
-      "league_points": 131,
-      "raw_points": 4470
-    },
-    {
       "team_id": "1",
       "league_points": 130,
-      "raw_points": 4342
+      "raw_points": 4615
     },
     {
-      "team_id": "8",
-      "league_points": 104,
-      "raw_points": 4218
+      "team_id": "2",
+      "league_points": 125,
+      "raw_points": 4670
     },
     {
       "team_id": "0",
-      "league_points": 100,
-      "raw_points": 4216
+      "league_points": 103,
+      "raw_points": 4445
     },
     {
-      "team_id": "5",
-      "league_points": 97,
-      "raw_points": 4150
-    },
-    {
-      "team_id": "9",
-      "league_points": 93,
-      "raw_points": 4129
+      "team_id": "8",
+      "league_points": 101,
+      "raw_points": 4426
     },
     {
       "team_id": "7",
-      "league_points": 92,
-      "raw_points": 4164
+      "league_points": 98,
+      "raw_points": 4416
+    },
+    {
+      "team_id": "5",
+      "league_points": 98,
+      "raw_points": 4384
     },
     {
       "team_id": "6",
       "league_points": 90,
-      "raw_points": 4120
+      "raw_points": 4356
+    },
+    {
+      "team_id": "9",
+      "league_points": 90,
+      "raw_points": 4347
     },
     {
       "team_id": "4",
-      "league_points": 80,
-      "raw_points": 4073
+      "league_points": 81,
+      "raw_points": 4298
     },
     {
       "team_id": "3",
-      "league_points": 73,
-      "raw_points": 4026
+      "league_points": 70,
+      "raw_points": 4192
     }
   ]
 }
